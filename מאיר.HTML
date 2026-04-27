@@ -5,94 +5,140 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>מרכז ההורדות של מאיר</title>
     <style>
+        /* עיצוב כללי */
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #1a1a1a;
-            color: #ffffff;
+            background-color: #121212;
+            color: #e0e0e0;
             margin: 0;
             padding: 20px;
         }
+
+        /* כותרת האתר */
         header {
             text-align: center;
-            padding: 40px;
-            background: linear-gradient(145deg, #2c3e50, #000000);
-            border-radius: 15px;
-            margin-bottom: 30px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.5);
-        }
-        h1 { margin: 0; color: #00d4ff; }
-        .container {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 20px;
-            max-width: 1000px;
-            margin: 0 auto;
-        }
-        .card {
-            background-color: #262626;
-            border-radius: 12px;
-            padding: 20px;
-            text-align: center;
-            transition: transform 0.3s;
+            padding: 50px 20px;
+            background: linear-gradient(145deg, #1f1f1f, #000000);
+            border-radius: 20px;
+            margin-bottom: 40px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.7);
             border: 1px solid #333;
         }
+
+        h1 { margin: 0; color: #00d4ff; font-size: 2.5rem; }
+        header p { color: #888; margin-top: 10px; }
+
+        /* סידור הכרטיסיות */
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        /* עיצוב כרטיסייה */
+        .card {
+            background-color: #1e1e1e;
+            border-radius: 15px;
+            padding: 25px;
+            text-align: center;
+            transition: all 0.3s ease;
+            border: 1px solid #2d2d2d;
+            position: relative;
+            overflow: hidden;
+        }
+
         .card:hover {
-            transform: translateY(-5px);
+            transform: translateY(-10px);
             border-color: #00d4ff;
+            box-shadow: 0 5px 20px rgba(0, 212, 255, 0.2);
         }
-        .icon { font-size: 50px; margin-bottom: 15px; }
+
+        .icon { font-size: 45px; margin-bottom: 15px; display: block; }
+
+        /* תיבת ההוראות (העזרה) */
+        .instruction-box {
+            background-color: rgba(255, 204, 0, 0.05);
+            border-right: 4px solid #ffcc00;
+            padding: 12px;
+            border-radius: 8px;
+            font-size: 13px;
+            color: #d1d1d1;
+            margin: 15px 0;
+            text-align: right;
+            line-height: 1.6;
+        }
+
+        .instruction-box b { color: #ffcc00; display: block; margin-bottom: 3px; }
+
+        /* כפתור הורדה */
         .btn-download {
-            display: inline-block;
-            background-color: #00d4ff;
-            color: #000;
-            padding: 10px 20px;
+            display: block;
+            background: linear-gradient(90deg, #00d4ff, #0072ff);
+            color: #fff;
+            padding: 12px;
             text-decoration: none;
-            border-radius: 5px;
+            border-radius: 8px;
             font-weight: bold;
-            margin-top: 15px;
+            transition: opacity 0.2s;
+            margin-top: 10px;
         }
-        .btn-download:hover { background-color: #0099cc; }
+
+        .btn-download:hover { opacity: 0.9; }
+
         .tag {
-            background: #444;
-            padding: 2px 8px;
-            border-radius: 4px;
-            font-size: 12px;
-            color: #bbb;
+            font-size: 11px;
+            background: #333;
+            padding: 3px 10px;
+            border-radius: 20px;
+            color: #00d4ff;
         }
     </style>
 </head>
 <body>
 
 <header>
-    <h1>המרכז להורדות וקבצים</h1>
-    <p>כל מה שצריך לבחור בנטפרי - במקום אחד</p>
+    <h1>TOP DOWNLOADS</h1>
+    <p>קבצים, סרטים וכלים לבחורי ישיבות (מותאם נטפרי)</p>
 </header>
 
 <div class="container">
-    <div class="card">
-        <div class="icon">📁</div>
-        <h3>רקעים למחשב ב-ZIP</h3>
-        <p>אוסף של 50 רקעי נוף מדהימים באיכות גבוהה.</p>
-        <span class="tag">גודל: 15MB</span><br>
-        <a href="LINK_TO_YOUR_ZIP" class="btn-download">הורד עכשיו</a>
-    </div>
-
+    
     <div class="card">
         <div class="icon">🎬</div>
-        <h3>סרטוני אקשן קצרים</h3>
-        <p>קטעי וידאו של אומנויות לחימה לשימוש ב-Kodular.</p>
-        <span class="tag">גודל: 45MB</span><br>
-        <a href="LINK_TO_YOUR_ZIP" class="btn-download">הורד עכשיו</a>
+        <h3>ג'קי צ'אן - אקשן נבחר</h3>
+        <span class="tag">פורמט: מוסווה (TXT)</span>
+        
+        <div class="instruction-box">
+            <b>💡 איך פותחים?</b>
+            1. הורד את הקובץ.<br>
+            2. שנה את הסיומת מ-txt ל-mp4.<br>
+            3. צפה בכיף!
+        </div>
+
+        <a href="קישור_לקובץ_הטקסט_שלך.txt" class="btn-download">הורדה מאובטחת</a>
     </div>
 
     <div class="card">
-        <div class="icon">⚙️</div>
-        <h3>תוכנות עזר</h3>
-        <p>נגן VLC וכלים לשינוי סיומות קבצים.</p>
-        <span class="tag">ZIP מאובטח</span><br>
-        <a href="LINK_TO_YOUR_ZIP" class="btn-download">הורד עכשיו</a>
+        <div class="icon">📦</div>
+        <h3>אוסף משחקי נוסטלגיה</h3>
+        <p>חבילת משחקים קטנים בתוך קובץ ZIP אחד שעובד בנטפרי.</p>
+        <span class="tag">גודל: 120MB</span>
+        <a href="קישור_לקובץ_הזיפ.zip" class="btn-download" style="margin-top: 85px;">הורד ZIP</a>
     </div>
+
+    <div class="card">
+        <div class="icon">🛠️</div>
+        <h3>כלי עזר למחשב</h3>
+        <p>נגן VLC ותוכנות לשינוי סיומות קבצים בקליק.</p>
+        <span class="tag">מומלץ לכל בחור</span>
+        <a href="קישור_לתוכנות.zip" class="btn-download" style="margin-top: 85px;">הורד חבילת כלים</a>
+    </div>
+
 </div>
+
+<p style="text-align: center; color: #555; margin-top: 50px;">נוצר על ידי מאיר &copy; 2026</p>
 
 </body>
 </html>
